@@ -22,8 +22,7 @@
 
 - Raspberry Pi
 - LCD Module
-- Node.js
-- Socket.io
+- Meteor(Node.js + Socket.io + MongoDB)
 
 ### 움직임 감지 키트
 
